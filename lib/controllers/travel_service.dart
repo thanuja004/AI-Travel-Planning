@@ -5,7 +5,7 @@ import 'package:geolocator/geolocator.dart';
 import 'package:intl/intl.dart';
 
 Future<String> fetchTravelDetails(String destination, int persons, double budget) async {
-  String apiKey = 'AIzaSyAv5IPGaA8KSUjWXg7WcRjFjNzvSJfPQ_U'; // Replace with your actual API key
+  String apiKey = 'AIzaSyAVgIBJiWPE5Rc2thQjkRtnIL0Wxpk0fK0'; // Replace with your actual API key
 
   // Get current date and time
   DateTime now = DateTime.now();

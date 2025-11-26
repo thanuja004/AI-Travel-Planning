@@ -5,7 +5,7 @@ import 'package:geolocator/geolocator.dart';
 import 'package:intl/intl.dart';
 
 Future<List<String>> fetchDestinations(int persons, int budget, int days) async {
-  String apiKey = 'AIzaSyAv5IPGaA8KSUjWXg7WcRjFjNzvSJfPQ_U'; // Replace with your actual API key
+  String apiKey = 'AIzaSyAVgIBJiWPE5Rc2thQjkRtnIL0Wxpk0fK0'; // Replace with your actual API key
 
   // Get current location
   Position position;
